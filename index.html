@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeoPlay | Professional Gaming Portal</title>
+    <meta name="description" content="Discover and play the best professional games online. High-quality gaming experience with NeoPlay.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav class="glass">
+                <a href="#" class="logo">NeoPlay</a>
+                <ul class="nav-links">
+                    <li><a href="#" class="nav-link">Home</a></li>
+                    <li><a href="#" class="nav-link">Top Games</a></li>
+                    <li><a href="#" class="nav-link">New Releases</a></li>
+                    <li><a href="#" class="nav-link">Categories</a></li>
+                </ul>
+                <div class="search-bar">
+                    <input type="text" id="game-search" placeholder="Search games...">
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero container">
+            <div class="hero-content">
+                <span class="hero-subtitle">NEXT GEN GAMING</span>
+                <h1>UNLEASH YOUR DIGITAL SOUL</h1>
+                <p>Experience the most immersive games with the latest graphics and gameplay. Join millions of players worldwide.</p>
+                <div style="margin-top: 2rem;">
+                    <a href="#games" class="btn btn-primary">Start Playing Now</a>
+                </div>
+            </div>
+            <div class="hero-image" id="hero-img"></div>
+        </section>
+
+        <section class="container" id="games">
+            <div class="section-title">
+                <h2>Popular Categories</h2>
+            </div>
+            <div class="categories" id="category-list">
+                <div class="category-tag active" data-category="all">All Games</div>
+                <div class="category-tag" data-category="action">Action</div>
+                <div class="category-tag" data-category="racing">Racing</div>
+                <div class="category-tag" data-category="rpg">RPG</div>
+                <div class="category-tag" data-category="strategy">Strategy</div>
+                <div class="category-tag" data-category="puzzle">Puzzle</div>
+            </div>
+
+            <div class="section-title">
+                <h2>Trending Games</h2>
+                <a href="#" style="color: var(--primary-color)">View All →</a>
+            </div>
+            
+            <div class="game-grid" id="game-container">
+                <!-- Games will be injected here by JS -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <a href="#" class="logo">NeoPlay</a>
+                    <p>The ultimate destination for professional gamers. High-quality games, seamless experience, and a thriving community.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Platform</h4>
+                    <a href="#">Games</a>
+                    <a href="#">Features</a>
+                    <a href="#">Mobile App</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <a href="#">About Us</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Contact</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookies</a>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 NeoPlay Gaming Portal. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
